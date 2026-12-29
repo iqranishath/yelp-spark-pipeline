@@ -26,7 +26,7 @@ Yelp JSON (Kaggle) -> raw volume -> bronze (Parquet) -> silver (cleaned) -> gold
 
 ## Key findings
 
-- **Category matters about 10 times more than city.** Ratings differ by 1.68 stars between categories but only 0.17 stars between cities.
+- **Category matters more than city.** Average ratings differ by 1.68 stars between categories, but by about 0.71 stars between cities.
 - **Specialised, mostly independent formats rate highest** (Coffee Roasteries 4.31, Poke 4.29, Vegan and Food Trucks 4.22). Fast food rates lowest (2.63).
 - **Higher prices go with higher ratings, but the effect levels off** after price level 3. Engagement rises 3.5 times from the cheapest to the most expensive level.
 - **Restaurants that offer delivery are rated lower** (3.41 vs 3.61). Parking and WiFi barely change ratings but go with much higher engagement.
